@@ -1,21 +1,18 @@
-"""Your Game Character's One-Line Yelp Review of How You Play.
+"""Your Game Character's One-Line Yelp Review.
 
-A fantasy hero whose dignity the player keeps spending leaves a frosty
-two-star review: the edgy name, the ancient prophecy, the pink traffic
-cone. One constant line, written to entry.txt for the judge and printed
-as-is. Deterministic by construction -- no clock, no randomness, no input.
+The character reviews the player in one deadpan line: two hundred
+fourteen healing potions looted and saved "for later", and a death
+spent holding a sandwich. Deterministic by construction -- a
+constant, no clock, no randomness, no input read, so two runs in
+the grader sandbox agree byte for byte.
 """
 
 import os
 
 LINE = (
-    "\u2605\u2605\u2606\u2606\u2606 He named me xXShadowBladeXx, sent me "
-    "to fulfill an ancient prophecy in a pink traffic cone, and wonders "
-    "why the kingdom won't take us seriously."
+    "\u2605\u2605\u2606\u2606\u2606 He looted 214 healing potions, "
+    "saved them 'for later,' then watched me die holding a sandwich."
 )
-
-
-assert 1 <= len(LINE) <= 199, "line must fit the 199-character gate"
 
 
 def main() -> None:

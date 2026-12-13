@@ -4,10 +4,10 @@
 [![rank](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/indra260/game-character-yelp-review-1213/rank.svg)](https://make.fun/c/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 [![reward](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/indra260/game-character-yelp-review-1213/reward.svg)](https://make.fun/c/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 
-One line, at most 199 characters: a video game hero leaves a Yelp-style
-star review of the player who controls them. The hero was there for all
-of it — the edgy name, the ancient prophecy, the pink traffic cone —
-and has opinions about the service.
+One line, at most 199 characters: a game character leaves a
+Yelp-style star review of the player who controls it. The complaint
+is the oldest habit in gaming -- 214 healing potions saved "for
+later", and a death spent holding a sandwich.
 
 ## Run
 
